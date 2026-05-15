@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: demo-backend
+Version: 0.1.0
+Summary: 订单管理 mini 应用 —— AI 原生低代码平台 MVP 的目标产品/测试夹具
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115
+Requires-Dist: uvicorn[standard]>=0.32
+Requires-Dist: sqlalchemy>=2.0
+Requires-Dist: pymysql>=1.1
+Requires-Dist: pydantic>=2.9
+Requires-Dist: pydantic-settings>=2.6
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3; extra == "dev"
+Requires-Dist: httpx>=0.27; extra == "dev"
